@@ -6,7 +6,7 @@
   * [**COURS**](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S10/COURS_Recherche_Dichotomique.ipynb)
 * **Algorithmes gloutons**
   * [Problème du sac à dos](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S10/SacADos.ipynb) => [Correction](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S10/SacADos_complet.ipynb)
-  * [Problème du rendu monnaie](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S10/Rendu_Monnaie.ipynb) => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S10/RenduMonnaie_complet.ipynb)
+  * [Problème du rendu monnaie](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S10/Rendu_Monnaie.ipynb) => [Correction](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/1nsi/main/S10/RenduMonnaie_complet.ipynb)
   
 * [KNN](KNN)
 
