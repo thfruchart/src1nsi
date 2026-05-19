@@ -11,7 +11,7 @@
 * [KNN](KNN)
 
 ### QCM
-* [Entraînement (dichotomie)](https://genumsi.inria.fr/qcm.php?h=51efee7a1c357a407ebe42eb6d3f5c40)
+* [Entraînement (dichotomie)](https://genumsi.inria.fr/qcm.php?h=51efee7a1c357a407ebe42eb6d3f5c40) => [CORRECTION](https://genumsi.inria.fr/qcm-corrige.php?cle=MjAxOzE2MTY7MTYxNzsxODQzOzI1MQ==)
 * [EVAL S10 (dichotomie+rendu monnaie)](https://genumsi.inria.fr/qcm.php?h=6bc68468f427b2b19d9dd0f257dee68a)
 
 Et aussi
