@@ -8,7 +8,7 @@
 
 ## Modèle Client-Serveur
 
-![Schéma](http://moodle.iutv.univ-paris13.fr/img/cm-update/js-cm-1-cm-update-523.png)
+![Schéma](Architecture-d’un-site-web-avec-MySQL-PHP.jpg)
 
 * Act 5. p. 77 
   * [Page reçue par le client](https://www.cahier-nsi.fr/pendules/)
