@@ -8,7 +8,7 @@ import pyxel
 import random
 
 pyxel.init(256, 256, title="SPACE BATTLE")
-pyxel.load('mesimages.pyxres')
+# pyxel.load('mesimages.pyxres')
 
 jeu = {'score' : 0, 'PV' : 3, 'FINI' : False, 'niveau' : 1}
 vaisseau = [60,60]
