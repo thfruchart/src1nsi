@@ -6,7 +6,7 @@ Depôt de NSI : première A
 * [regles-et-conseils-python.pdf](regles-et-conseils-python.pdf)
 
 
-[Découverte de pyxel](proj/pyxel)
+[](proj/pyxel)
 ### Séquences (avec les n° du cahier)
 * [S0 : programmation avec Python](S0)
 * [S1 : représentation des nombres](S1)
