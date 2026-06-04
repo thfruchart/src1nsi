@@ -1,6 +1,11 @@
 # 1nsi
 Depôt de NSI : première A
 
+### Nuit du code
+* [documentation-pyxel.pdf](documentation-pyxel.pdf)
+* [regles-et-conseils-python.pdf](regles-et-conseils-python.pdf)
+
+
 [Découverte de pyxel](proj/pyxel)
 ### Séquences (avec les n° du cahier)
 * [S0 : programmation avec Python](S0)
