@@ -1,6 +1,6 @@
 # Architecture et systèmes d'exploitation
 
-![Calculatrice mécanique](https://fr.wikipedia.org/wiki/Calculatrice_m%C3%A9canique#/media/Fichier:Calculator_divisumma24_hg.jpg)
+- [Calculatrice mécanique](https://fr.wikipedia.org/wiki/Calculatrice_m%C3%A9canique#/media/Fichier:Calculator_divisumma24_hg.jpg)
 
 
 ## Architecture de Von Neumann
