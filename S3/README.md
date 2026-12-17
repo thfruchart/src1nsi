@@ -21,4 +21,4 @@
 ### QCM
 * [Entraînement : `list`](https://genumsi.inria.fr/qcm.php?h=bb1228ec37442a326e9c5682b62fe8a6)
 * [Entraînement : `dict`](https://genumsi.inria.fr/qcm.php?h=cbb959459c8a953f46ea79e0c939647e)
-* [EVAL LIST-TUPLE-DICT](https://genumsi.inria.fr/qcm.php?h=e79034e09e84584ff2d87685cb6039c1)
+* [EVAL List-Tuple-Dict](https://genumsi.inria.fr/qcm.php?h=156fe1fe61f3acbb43d4c06f2ed7f5aa)
